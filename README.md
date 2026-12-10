@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Kamila and I'm a developer, from Brazil.</h2>
+<h2 data-importer="text" align="left">Oi 👋! Meu nome é Kamila e sou estudante de sistemas de informação!.</h2>
 
 ###
 
